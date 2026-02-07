@@ -1,0 +1,12 @@
+<h2>Posts</h2>
+<hr>
+<button style="margin-right: 6px;" (click)="buscarPosts()">Mostrar Posts</button>
+
+<ul>
+    @for (posts of posts(); track posts.id) {
+        <li>
+            {{posts.title}} ({{posts.body}})
+            <a routerLink="/post/{{posts.id}}">Detalhes do Post</a>
+        </li>
+    }
+</ul>
